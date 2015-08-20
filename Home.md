@@ -1,1 +1,1 @@
-Welcome to the rails-dev-box wiki!
+rails-dev-box wiki
